@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#6366f1" />
+    <meta name="description" content="Notlarını, görevlerini ve hedeflerini tek bir yerde yönet." />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="icon" href="%PUBLIC_URL%/icons/icon-192x192.png" />
+    <title>NotDefteri</title>
+  </head>
+  <body>
+    <noscript>JavaScript etkinleştirilmelidir.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
